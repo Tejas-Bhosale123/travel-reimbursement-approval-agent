@@ -1,0 +1,24 @@
+{
+    "claim_id": "CLM003",
+    "employee_id": "EMP1003",
+    "employee_name": "Rahul Verma",
+    "decision": "Rejected",
+    "claimed_amount": 8500,
+    "approved_amount": 0,
+    "deductions": 8500,
+    "currency": "INR",
+    "missing_documents": [],
+    "policy_references": [
+        "Duplicate reimbursement claims are not allowed"
+    ],
+    "tool_results": {
+        "policy_lookup": "Passed",
+        "receipt_checker": "Passed",
+        "limit_checker": "Passed",
+        "duplicate_checker": "Duplicate Claim Detected",
+        "approval_checker": "Not Applicable"
+    },
+    "confidence": 0.99,
+    "reason": "The submitted reimbursement has already been claimed previously.",
+    "timestamp": "2026-06-30T10:25:00Z"
+}

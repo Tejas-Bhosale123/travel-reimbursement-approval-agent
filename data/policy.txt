@@ -1,0 +1,15 @@
+Hotel limit = ₹5000/night
+
+Meal = ₹800/day
+
+Taxi = ₹1500/day
+
+Flight must be Economy.
+
+Receipt mandatory above ₹500.
+
+Duplicate claims rejected.
+
+Claim > ₹50000 requires manager approval.
+
+Missing receipt → Manual Review.

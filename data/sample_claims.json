@@ -1,0 +1,137 @@
+[
+  {
+    "claim_id": "CLM001",
+    "employee_id": "EMP1001",
+    "employee_name": "Rahul Sharma",
+    "department": "Sales",
+    "travel_dates": {
+      "start": "2026-06-10",
+      "end": "2026-06-12"
+    },
+    "expenses": [
+      {
+        "category": "Hotel",
+        "amount": 4500,
+        "receipt_id": "R001"
+      },
+      {
+        "category": "Meal",
+        "amount": 700,
+        "receipt_id": "R002"
+      },
+      {
+        "category": "Taxi",
+        "amount": 1200,
+        "receipt_id": "R003"
+      }
+    ],
+    "total_claim_amount": 6400
+  },
+
+  {
+    "claim_id": "CLM002",
+    "employee_id": "EMP1002",
+    "employee_name": "Priya Patel",
+    "department": "Marketing",
+    "travel_dates": {
+      "start": "2026-06-15",
+      "end": "2026-06-16"
+    },
+    "expenses": [
+      {
+        "category": "Hotel",
+        "amount": 6200,
+        "receipt_id": "R004"
+      },
+      {
+        "category": "Meal",
+        "amount": 950,
+        "receipt_id": "R005"
+      },
+      {
+        "category": "Taxi",
+        "amount": 1000,
+        "receipt_id": "R006"
+      }
+    ],
+    "total_claim_amount": 8150
+  },
+
+  {
+    "claim_id": "CLM003",
+    "employee_id": "EMP1003",
+    "employee_name": "Amit Verma",
+    "department": "Finance",
+    "travel_dates": {
+      "start": "2026-06-18",
+      "end": "2026-06-19"
+    },
+    "expenses": [
+      {
+        "category": "Business Class Flight",
+        "amount": 42000,
+        "receipt_id": "R007"
+      },
+      {
+        "category": "Luxury Hotel",
+        "amount": 12000,
+        "receipt_id": "R008"
+      }
+    ],
+    "total_claim_amount": 54000
+  },
+
+  {
+    "claim_id": "CLM004",
+    "employee_id": "EMP1004",
+    "employee_name": "Sneha Kulkarni",
+    "department": "HR",
+    "travel_dates": {
+      "start": "2026-06-20",
+      "end": "2026-06-21"
+    },
+    "expenses": [
+      {
+        "category": "Hotel",
+        "amount": 4800,
+        "receipt_id": "R009"
+      },
+      {
+        "category": "Meal",
+        "amount": 600,
+        "receipt_id": null
+      }
+    ],
+    "total_claim_amount": 5400
+  },
+
+  {
+    "claim_id": "CLM005",
+    "employee_id": "EMP1001",
+    "employee_name": "Rahul Sharma",
+    "department": "Sales",
+    "travel_dates": {
+      "start": "2026-06-10",
+      "end": "2026-06-12"
+    },
+    "expenses": [
+      {
+        "category": "Hotel",
+        "amount": 4500,
+        "receipt_id": "R001"
+      },
+      {
+        "category": "Meal",
+        "amount": 700,
+        "receipt_id": "R002"
+      },
+      {
+        "category": "Taxi",
+        "amount": 1200,
+        "receipt_id": "R003"
+      }
+    ],
+    "total_claim_amount": 6400,
+    "duplicate_of": "CLM001"
+  }
+]

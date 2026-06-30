@@ -1,0 +1,25 @@
+{
+    "claim_id": "CLM001",
+    "employee_id": "EMP1001",
+    "employee_name": "John Doe",
+    "decision": "Approved",
+    "claimed_amount": 4800,
+    "approved_amount": 4800,
+    "deductions": 0,
+    "currency": "INR",
+    "missing_documents": [],
+    "policy_references": [
+        "Hotel reimbursement up to ₹5000/night",
+        "Receipt attached and verified"
+    ],
+    "tool_results": {
+        "policy_lookup": "Passed",
+        "receipt_checker": "Passed",
+        "limit_checker": "Passed",
+        "duplicate_checker": "No Duplicate Found",
+        "approval_checker": "No Manager Approval Required"
+    },
+    "confidence": 0.99,
+    "reason": "The reimbursement request complies with all company travel policies.",
+    "timestamp": "2026-06-30T10:15:00Z"
+}

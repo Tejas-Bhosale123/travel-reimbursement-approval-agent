@@ -1,0 +1,24 @@
+{
+    "claim_id": "CLM002",
+    "employee_id": "EMP1002",
+    "employee_name": "Alice Smith",
+    "decision": "Partially Approved",
+    "claimed_amount": 6200,
+    "approved_amount": 5000,
+    "deductions": 1200,
+    "currency": "INR",
+    "missing_documents": [],
+    "policy_references": [
+        "Maximum hotel reimbursement is ₹5000/night"
+    ],
+    "tool_results": {
+        "policy_lookup": "Passed",
+        "receipt_checker": "Passed",
+        "limit_checker": "Exceeded Hotel Limit",
+        "duplicate_checker": "No Duplicate Found",
+        "approval_checker": "No Approval Needed"
+    },
+    "confidence": 0.96,
+    "reason": "Hotel expense exceeded the policy limit by ₹1200. Remaining amount has been approved.",
+    "timestamp": "2026-06-30T10:20:00Z"
+}

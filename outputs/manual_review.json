@@ -1,0 +1,28 @@
+{
+    "claim_id": "CLM004",
+    "employee_id": "EMP1004",
+    "employee_name": "Priya Sharma",
+    "decision": "Manual Review",
+    "claimed_amount": 42000,
+    "approved_amount": 0,
+    "deductions": 0,
+    "currency": "INR",
+    "missing_documents": [
+        "Hotel Receipt",
+        "Flight Ticket"
+    ],
+    "policy_references": [
+        "Receipts are mandatory for claims above ₹500",
+        "Claims with missing documents require manual review"
+    ],
+    "tool_results": {
+        "policy_lookup": "Passed",
+        "receipt_checker": "Receipt Missing",
+        "limit_checker": "Not Evaluated",
+        "duplicate_checker": "No Duplicate Found",
+        "approval_checker": "Pending"
+    },
+    "confidence": 0.68,
+    "reason": "Required supporting documents are missing. Claim has been routed for manual verification.",
+    "timestamp": "2026-06-30T10:30:00Z"
+}
